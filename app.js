@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var REMOTE_URL = "https://raw.githubusercontent.com/ghsanhsyn893-arch/duas-app/main/data.json";
+  var REMOTE_URL = "https://raw.githubusercontent.com/nnuuu4128-collab/duas-app2/main/data.json";
   var DATA = window.DATA;
   var ITEMS = DATA.items;
   var CATS = DATA.categories;
